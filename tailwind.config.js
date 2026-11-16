@@ -18,7 +18,8 @@ export default {
       },
       fontFamily : {
         'title': "'Josefin Sans', sans-serif",
-        'default': "'Rubik', sans-serif"
+        'default': "'Rubik', sans-serif",
+				'building': "'Nunito', sans-serif"
       },
       spacing: {
         'header': '70px'
